@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>請截圖存網址_18個網址收藏整理_網址截圖存檔指南</title>
+<meta name="description" content="請截圖存網址的實用指南：整理18個以上值得收藏的網址清單，講解網址截圖存檔技巧、瀏覽器書籤管理與防失效方法，內容完整可操作。">
+<meta name="keywords" content="請截圖存網址,網址收藏,網址截圖,網址存檔,書籤管理">
+<meta property="og:title" content="請截圖存網址｜18個以上網址收藏整理">
+<meta property="og:description" content="整理18個以上值得截圖收藏的網址，從截圖存檔、書籤分類到失效備援，一次講清楚。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/jietu-cun-wangzhi/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "請截圖存網址",
+  "url": "https://example.com/jietu-cun-wangzhi/",
+  "description": "請截圖存網址的實用指南，整理18個以上值得收藏的網址清單與截圖存檔方法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "網址存檔研究社",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1e6f8f;
+  --brand-dark:#124a61;
+  --brand-light:#e6f3f8;
+  --accent:#f2a03d;
+  --accent-dark:#c47a1f;
+  --ink:#1c2430;
+  --ink-soft:#4a5866;
+  --line:#d8e2e8;
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(18,74,97,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.container{width:min(92%,var(--maxw));margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1.15rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;font-size:.95rem}
+.main-nav a{color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.main-nav a:hover,.main-nav a.active{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf5f9 0%,#f7fafc 55%,#fdf3e4 100%);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.badge{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;font-size:.8rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-figcap{font-size:.8rem;color:var(--ink-soft);margin-top:.6rem;text-align:center}
+
+/* sections */
+section{padding:3rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:820px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);margin:0}
+.kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--accent-dark);text-transform:uppercase;margin-bottom:.4rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* site cards */
+.site-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.site-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;display:flex;flex-direction:column;gap:.55rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(18,74,97,.16);border-color:var(--brand)}
+.site-card .tag-row{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.site-cat{font-size:.72rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:.15rem .6rem;border-radius:999px}
+.site-idx{font-size:.8rem;color:#9aa8b4;font-weight:700}
+.site-card h3{font-size:1.05rem;margin:0;color:var(--ink)}
+.site-card p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.site-url{font-size:.8rem;color:var(--brand-dark);word-break:break-all;background:#f2f7fa;border-radius:8px;padding:.35rem .55rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.mini-btn{
+  font-size:.8rem;padding:.35rem .7rem;border-radius:8px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;transition:.2s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#3a2606}
+.empty-msg{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* guide grid */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.guide-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow)}
+.guide-item h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.guide-item p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .6rem}
+.step-num{
+  width:36px;height:36px;border-radius:10px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;
+}
+.guide-item figure{margin:.7rem 0 0}
+.guide-item img{border-radius:10px;border:1px solid var(--line)}
+.guide-item figcaption{font-size:.78rem;color:#8b98a4;margin-top:.4rem}
+
+/* compare */
+.compare-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#f4fafc}
+td strong{color:var(--brand-dark)}
+
+/* likes */
+.like-row{display:flex;align-items:center;gap:.9rem;margin-top:1.2rem;flex-wrap:wrap}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+  padding:.55rem 1.1rem;border-radius:999px;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:#ffe9e9;border-color:#e88;color:#a12b2b}
+.like-btn.liked .heart{transform:scale(1.15)}
+.heart{transition:transform .2s;display:inline-block}
+.like-note{font-size:.85rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem .2rem;box-shadow:var(--shadow)}
+details[open]{border-color:var(--brand)}
+summary{cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";font-weight:700;color:var(--accent-dark);transition:.2s}
+details[open] summary::after{content:"－"}
+details .faq-body{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* cta */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem;color:#fff}
+.cta-band p{margin:0 0 1rem;color:#d8ecf4;font-size:.96rem}
+.cta-band .btn-primary{background:var(--accent);color:#3a2606}
+.cta-band .btn-primary:hover{background:#ffb955}
+.copy-link{
+  width:100%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;
+  padding:.65rem .9rem;border-radius:10px;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.copy-link:hover{background:rgba(255,255,255,.24)}
+
+/* footer */
+.site-footer{background:#12303d;color:#c6d8e1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1.02rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;color:#a9c0cc;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem}
+.site-footer a{color:#c6d8e1}
+.site-footer a:hover{color:#ffd28a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ea9b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,74,97,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12303d;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4% 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .site-header{position:sticky}
+  .header-inner{flex-wrap:wrap;position:relative}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0}
+  .filter-bar{gap:.5rem}
+  .cta-band{padding:1.5rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .badges{gap:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="請截圖存網址 首頁">
+      <span class="logo-mark" aria-hidden="true">截</span>
+      請截圖存網址
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 選單</button>
+    <nav class="main-nav" id="mainNav" aria-label="主導覽">
+      <ul>
+        <li><a href="#recommend">網址清單</a></li>
+        <li><a href="#guide">截圖方法</a></li>
+        <li><a href="#tools">工具比較</a></li>
+        <li><a href="#faq">常見問題</a></li>
+        <li><a href="#join">加入收藏</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>請截圖存網址：18 個以上值得留存的網址收藏指南</h1>
+        <p class="lead">有些網頁今天還開得到，明天就換了網域、改了路徑，甚至整站下架。把重要網址「截圖 ＋ 存址」雙軌並行，是最省成本的備份習慣。本頁整理 18 個以上值得收藏的網址類別、逐步驟的截圖存址流程、工具比較與常見問題，讓你的收藏不再只是躺在書籤裡發霉。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">查看 18+ 網址清單</a>
+          <a class="btn btn-ghost" href="#guide">先學截圖存址方法</a>
+        </div>
+        <div class="badges">
+          <span class="badge">18+ 網址分類</span>
+          <span class="badge">截圖存址雙軌</span>
+          <span class="badge">書籤備援思路</span>
+          <span class="badge">手機可操作</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517292987719-0369a794ec0f?auto=format&fit=crop&w=900&q=80" alt="筆電螢幕上開啟多個網頁分頁並同時截圖存檔的工作畫面" loading="eager">
+        <figcaption class="hero-figcap">截圖與存址同時進行，是最防失效的網址收藏方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Archive</span>
+        <h2>為什麼「請截圖存網址」比單純加書籤更可靠</h2>
+        <p>書籤只記得位置，不記得內容。網址一旦失效，你只剩下一個打不開的連結；截圖留下的是當時的畫面和資訊，兩者相加，才是完整的收藏。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>18+</strong><span>本頁精選網址數量</span></div>
+        <div class="stat"><strong>3 層</strong><span>截圖、存址、備份</span></div>
+        <div class="stat"><strong>2 分鐘</strong><span>單一網址存檔時間</span></div>
+        <div class="stat"><strong>0 成本</strong><span>用瀏覽器即可完成</span></div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft)">網址收藏真正的風險，來自「內容變動」與「連結失效」兩件事。內容會改版，價格會調整，頁面會下線，所以看到值得留存的網址時，請立刻截圖存址：先用截圖保存當下資訊，再用書籤或筆記記住路徑；最後補上一份可搜尋的備註，寫明為什麼要收藏這個網址。這三個動作做熟以後，每次只需要多花一分鐘，卻能在半年後救回你不少時間。</p>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">18+ 網址收藏清單</span>
+        <h2>值得請截圖存網址的 18 個收藏類別</h2>
+        <p>以下依用途分類，涵蓋資料查詢、工具參考、內容閱讀、生活實用與學習備援等方向。每個項目都建議「截圖一頁 ＋ 存址備註」兩件事一起做。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" class="search-input" placeholder="搜尋網址名稱、類別或用途…" aria-label="搜尋網址清單">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="資料">資料查詢</button>
+        <button class="chip" data-filter="工具">工具參考</button>
+        <button class="chip" data-filter="內容">內容閱讀</button>
+        <button class="chip" data-filter="生活">生活實用</button>
+        <button class="chip" data-filter="學習">學習備援</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">目前顯示 18 個收藏類別，點選標籤可篩選，輸入關鍵字可即時過濾。</p>
+
+      <div class="site-grid" id="siteGrid">
+        <article class="site-card" data-cat="資料" data-title="公開資料查詢入口">
+          <div class="tag-row"><span class="site-cat">資料查詢</span><span class="site-idx">#01</span></div>
+          <h3>公開資料查詢入口</h3>
+          <p>各類統計、公告與開放資料的入口頁。頁面常有更新日期與檔期，截圖時記得連同日期一起拍下。</p>
+          <span class="site-url">example.org/open-data</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/open-data">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="資料" data-title="物價與費用比較頁">
+          <div class="tag-row"><span class="site-cat">資料查詢</span><span class="site-idx">#02</span></div>
+          <h3>物價與費用比較頁</h3>
+          <p>價格類資訊變動最快，今天截圖存址，明天比對才有依據。建議同時記錄查詢日期與地區。</p>
+          <span class="site-url">example.org/price-compare</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/price-compare">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="資料" data-title="行事曆與檔期頁">
+          <div class="tag-row"><span class="site-cat">資料查詢</span><span class="site-idx">#03</span></div>
+          <h3>行事曆與檔期頁</h3>
+          <p>活動檔期、上下架時間、報名截止日等到期就消失的資訊，最適合截圖保存原始公告畫面。</p>
+          <span class="site-url">example.org/calendar-notice</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/calendar-notice">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工具" data-title="網頁截圖延伸工具">
+          <div class="tag-row"><span class="site-cat">工具參考</span><span class="site-idx">#04</span></div>
+          <h3>網頁截圖延伸工具</h3>
+          <p>整頁長截圖、區域截圖與自動命名，適合一次收下完整頁面。安裝後先設定好輸出資料夾。</p>
+          <span class="site-url">example.org/fullpage-shot</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/fullpage-shot">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工具" data-title="書籤同步與整理工具">
+          <div class="tag-row"><span class="site-cat">工具參考</span><span class="site-idx">#05</span></div>
+          <h3>書籤同步與整理工具</h3>
+          <p>跨裝置同步、自動去重、標籤分類，讓存下來的網址真的能被找回來，而不是堆成一片混亂。</p>
+          <span class="site-url">example.org/bookmark-sync</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/bookmark-sync">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工具" data-title="離線閱讀與存檔服務">
+          <div class="tag-row"><span class="site-cat">工具參考</span><span class="site-idx">#06</span></div>
+          <h3>離線閱讀與存檔服務</h3>
+          <p>把網頁存成可離線閱讀的檔案，屬於截圖之外的第三層保險。適合長文與重要公告。</p>
+          <span class="site-url">example.org/offline-archive</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/offline-archive">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="內容" data-title="長文專欄首頁">
+          <div class="tag-row"><span class="site-cat">內容閱讀</span><span class="site-idx">#07</span></div>
+          <h3>長文專欄首頁</h3>
+          <p>有深度、需要反覆回看的內容，建議截圖「標題 ＋ 作者 ＋ 日期」三元素，日後比對才不會張冠李戴。</p>
+          <span class="site-url">example.org/longform</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/longform">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="內容" data-title="觀點與評論彙整">
+          <div class="tag-row"><span class="site-cat">內容閱讀</span><span class="site-idx">#08</span></div>
+          <h3>觀點與評論彙整</h3>
+          <p>觀點文章容易被刪改，截圖存址能保留當時的立場與語氣，日後回看差異會很明顯。</p>
+          <span class="site-url">example.org/opinion-hub</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/opinion-hub">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="內容" data-title="研究報告下載頁">
+          <div class="tag-row"><span class="site-cat">內容閱讀</span><span class="site-idx">#09</span></div>
+          <h3>研究報告下載頁</h3>
+          <p>報告檔名往往含版本與年份，截圖時一併拍下版本標示，避免日後分不清新舊版。</p>
+          <span class="site-url">example.org/report-download</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/report-download">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="生活" data-title="交通時刻查詢">
+          <div class="tag-row"><span class="site-cat">生活實用</span><span class="site-idx">#10</span></div>
+          <h3>交通時刻查詢</h3>
+          <p>時刻表常隨季節或工程調整，截圖存址比單純記住班次更保險，出差前尤其需要。</p>
+          <span class="site-url">example.org/transport-time</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/transport-time">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="生活" data-title="天氣與警示公告">
+          <div class="tag-row"><span class="site-cat">生活實用</span><span class="site-idx">#11</span></div>
+          <h3>天氣與警示公告</h3>
+          <p>突發警示頁面生命週期短，截圖存址可留檔，也方便跟同事、家人分享當時狀況。</p>
+          <span class="site-url">example.org/weather-alert</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/weather-alert">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="生活" data-title="醫療門診預約頁">
+          <div class="tag-row"><span class="site-cat">生活實用</span><span class="site-idx">#12</span></div>
+          <h3>醫療門診預約頁</h3>
+          <p>預約頁與電話資訊建議截圖存址，並在備註寫上「最後確認日期」，避免用舊資訊跑錯一趟。</p>
+          <span class="site-url">example.org/clinic-booking</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/clinic-booking">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="生活" data-title="證件與補換發說明">
+          <div class="tag-row"><span class="site-cat">生活實用</span><span class="site-idx">#13</span></div>
+          <h3>證件與補換發說明</h3>
+          <p>流程與應備文件常在改，截圖存址加上「辦理日期」備註，是最安心的做法。</p>
+          <span class="site-url">example.org/doc-renew-guide</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/doc-renew-guide">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="學習" data-title="開放課程目錄">
+          <div class="tag-row"><span class="site-cat">學習備援</span><span class="site-idx">#14</span></div>
+          <h3>開放課程目錄</h3>
+          <p>課程頁會下架，章節與講義連結也會失效。截圖課程大綱，再存目錄網址，最不容易留遺憾。</p>
+          <span class="site-url">example.org/course-catalog</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/course-catalog">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="學習" data-title="術語與名詞解釋">
+          <div class="tag-row"><span class="site-cat">學習備援</span><span class="site-idx">#15</span></div>
+          <h3>術語與名詞解釋</h3>
+          <p>定義類頁面適合截圖，內容精簡、方便隨查。存址時可加上「查閱情境」備註。</p>
+          <span class="site-url">example.org/glossary</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/glossary">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="學習" data-title="素養與測驗練習平台">
+          <div class="tag-row"><span class="site-cat">學習備援</span><span class="site-idx">#16</span></div>
+          <h3>素養與測驗練習平台</h3>
+          <p>題庫與練習介面常改版，截圖存址可保留當下的題型與說明，作為複習依據。</p>
+          <span class="site-url">example.org/practice-test</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/practice-test">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="資料" data-title="法規與規範查詢">
+          <div class="tag-row"><span class="site-cat">資料查詢</span><span class="site-idx">#17</span></div>
+          <h3>法規與規範查詢</h3>
+          <p>條文會修正，截圖時務必連同「修正日期」與「施行日期」一起拍下，才算有效證據。</p>
+          <span class="site-url">example.org/regulation-search</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/regulation-search">複製連結</button>
+          </div>
+        </article>
+
+        <article class="site-card" data-cat="工具" data-title="匯率與單位換算">
+          <div class="tag-row"><span class="site-cat">工具參考</span><span class="site-idx">#18</span></div>
+          <h3>匯率與單位換算</h3>
+          <p>換算類頁面即時變動，截圖存址可作為報價與比價的依據，記得記錄抓圖時間。</p>
+          <span class="site-url">example.org/unit-convert</span>
+          <div class="card-actions">
+            <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn copy" data-url="https://example.org/unit-convert">複製連結</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">找不到符合的收藏項目，請換個關鍵字或點選「全部」。</p>
+
+      <div class="like-row">
+        <button class="like-btn" id="likeBtn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> <span id="likeCount">128</span> 人覺得這份清單有用</button>
+        <span class="like-note" id="likeNote">點一下支持這份「請截圖存網址」清單。</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Step by Step</span>
+        <h2>截圖存網址的四步標準流程</h2>
+        <p>要讓收藏真正可用，重點不在截得多漂亮，而在「截圖、存址、命名、備註」四件事有沒有每次都做到。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <div class="step-num">1</div>
+          <h3>先確認要留存的資訊</h3>
+          <p>截圖前先自問：我需要留下的是價格、日期、流程，還是整段說明？先鎖定關鍵區塊，再決定截圖範圍。若頁面有「更新時間」與「版本號」，請務必一起拍進去；這些小字日後往往是最重要的判斷依照。</p>
+        </div>
+        <div class="guide-item">
+          <div class="step-num">2</div>
+          <h3>截圖存址，雙軌並行</h3>
+          <p>用整頁截圖收下完整畫面，同時把網址複製到書籤或筆記。切記：只有截圖，日後想重新查最新資料會找不到路；只有書籤，頁面一改就查不到原貌。兩者並行，才是「請截圖存網址」的本意。</p>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="桌面上的筆記本與手機，用來記錄網址與截圖備註的收藏流程" loading="lazy">
+            <figcaption>手寫備註搭配截圖存址，可大幅提升日後搜尋效率。</figcaption>
+          </figure>
+        </div>
+        <div class="guide-item">
+          <div class="step-num">3</div>
+          <h3>統一命名與標籤</h3>
+          <p>建議格式為「日期_類別_主題」，例如「20261203_資料_開放資料入口」。截圖檔名與書籤標題保持一致，再用同一組標籤（資料、工具、內容、生活、學習）管理，日後用搜尋就能一次撈出來。</p>
+        </div>
+        <div class="guide-item">
+          <div class="step-num">4</div>
+          <h3>三個月回查一次</h3>
+          <p>收藏不是一勞永逸。每隔三個月抽檢一批網址，確認是否失效、內容是否大幅改版；若已失效，補一張網頁快取或離線檔，並在備註寫下更換原因。這個小習慣，能讓你的網址收藏庫保持可用。</p>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="筆電螢幕顯示資料整理介面，對應網址收藏庫的定期回查作業" loading="lazy">
+            <figcaption>定期回查收藏庫，是防止連結變成死地址的關鍵。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Comparison</span>
+        <h2>四種網址存檔方式比較</h2>
+        <p>不同情境適合不同做法：趕時間用純截圖，要長期追蹤就該多存一份離線檔。下表整理各方式的適用情境與注意事項。</p>
+      </div>
+      <div class="compare-wrap">
+        <table>
+          <thead>
+            <tr><th>存檔方式</th><th>適合情境</th><th>優點</th><th>注意事項</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>純截圖</strong></td><td>價格、公告、時刻表等短效資訊</td><td>速度快、可視化、一眼看懂</td><td>無法點擊原連結，需另存網址</td></tr>
+            <tr><td><strong>截圖 ＋ 書籤</strong></td><td>需要持續追蹤的官方頁面</td><td>保留原貌又能回去查最新</td><td>需定期整理，避免書籤過多</td></tr>
+            <tr><td><strong>離線檔存頁</strong></td><td>長文、研究報告、重要規範</td><td>可搜尋、可離線閱讀</td><td>版面可能走位，檔案較佔空間</td></tr>
+            <tr><td><strong>截圖 ＋ 備註筆記</strong></td><td>需要記錄判斷理由的收藏</td><td>資訊完整，日後好回溯</td><td>需自律維持命名與標籤一致</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-soft)">實務上最推薦給一般使用者的組合是「截圖 ＋ 書籤 ＋ 一行備註」。操作成本低、回收效益高，而且手機與電腦都能完成。若你收藏的是會影響工作決策的資料，再額外補上一份離線檔或快取連結，等於為網址買了第二份保險。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>請截圖存網址的常見問題</h2>
+        <p>以下整理收藏過程最常被問到的事情，包含命名、同步、失效處理與隱私考量。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>截圖要存整頁還是只截重點？</summary>
+          <div class="faq-body">視用途而定。若資訊集中在單一區塊，只截重點就夠；若是公告或規範類內容，建議整頁截圖，並補一張包含網址列與日期的畫面，日後爭議時比較好對照。</div>
+        </details>
+        <details>
+          <summary>書籤和截圖分開存放嗎？</summary>
+          <div class="faq-body">建議分開但彼此對應。書籤用統一標籤管理，截圖依日期分資料夾，並在兩邊使用相同命名。這樣即使書籤失效，還能從截圖反查原始網址；反之也能從書籤找回原始畫面。</div>
+        </details>
+        <details>
+          <summary>網址已經失效了怎麼辦？</summary>
+          <div class="faq-body">先確認是否只是換網域或改路徑，可嘗試從網站首頁重新搜尋。若確定下架，可到網頁快取或離線存檔服務找歷史版本，並在你收藏的備註中標記「已失效」及替代連結，避免下次再踩一次。</div>
+        </details>
+        <details>
+          <summary>手機也能做到完整的截圖存網址嗎？</summary>
+          <div class="faq-body">可以。手機可長截圖搭配瀏覽器新增書籤，再用登入同一帳號的同步功能回傳電腦。若要存整頁，多數手機系統內建長截圖功能，注意記憶體不足時要分段截取。</div>
+        </details>
+        <details>
+          <summary>收藏網址會帶來隱私或資安風險嗎？</summary>
+          <div class="faq-body">會。含個人資料、訂單編號或登入後的頁面不建議直接截圖公開分享；若要留存，請先遮蔽敏感欄位，並避免把截圖上傳到公開相簿。網址本身也可能帶有追蹤參數，分享前可先檢查。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把這個頁面也截圖存址吧</h2>
+          <p>下一次看到值得留存的網址，記得先截圖、再存址，最後補一行備註。把這句當作你的收藏口訣，你的網址庫會越來越可靠。也歡迎把本頁加入你的「資料查詢」分類，日後回查 18 個收藏類別更方便。</p>
+          <button class="btn btn-primary" id="copyPage">複製本頁連結</button>
+        </div>
+        <div>
+          <button class="copy-link" data-url="https://example.com/jietu-cun-wangzhi/">https://example.com/jietu-cun-wangzhi/</button>
+          <p style="font-size:.82rem;color:#bcd6e2;margin-top:.7rem">點一下即可複製，並記得到書籤列建立同名收藏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>請截圖存網址</h3>
+        <p>專注整理網址收藏、截圖存檔與書籤管理方法，協助你把重要的網路資訊留住。內容聚焦資料查詢、工具參考、內容閱讀、生活實用與學習備援五個方向。</p>
+      </div>
+      <div>
+        <h3>頁內導覽</h3>
+        <ul>
+          <li><a href="#recommend">18+ 網址清單</a></li>
+          <li><a href="#guide">截圖存址方法</a></li>
+          <li><a href="#tools">存檔方式比較</a></li>
+          <li><a href="#faq">常見問題</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>收藏提醒</h3>
+        <ul>
+          <li>截圖記得連同日期與網址列</li>
+          <li>命名統一為「日期_類別_主題」</li>
+          <li>每三個月抽檢一批網址</li>
+          <li>敏感頁面請先遮蔽再分享</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 網址存檔研究社 · 請截圖存網址</span>
+      <span>網址截圖存檔與書籤管理實用指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到頁面頂端">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 關閉':'☰ 選單';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 選單';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function setActive(){
+    var pos=window.scrollY+120,current=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href')==='#'+current.id);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter + search */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.site-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var filterNote=document.getElementById('filterNote');
+  var emptyMsg=document.getElementById('emptyMsg');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var catOk=(activeFilter==='all')||(cat===activeFilter);
+      var kwOk=(kw==='')||text.indexOf(kw)>-1||title.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) count++;
+    });
+    emptyMsg.style.display=count===0?'block':'none';
+    filterNote.textContent='目前顯示 '+count+' 個收藏類別'+(activeFilter==='all'?'':'（'+activeFilter+'）')+(kw?'，搜尋關鍵字：'+searchInput.value.trim():'')+'。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* favorite toggle */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，記得同步截圖存址':'已取消收藏');
+    });
+  });
+
+  /* copy link */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve,reject){
+      var ta=document.createElement('textarea');
+      ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');resolve();}catch(e){reject(e);}
+      document.body.removeChild(ta);
+    });
+  }
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      copyText(btn.getAttribute('data-url')).then(function(){
+        var old=btn.textContent;
+        btn.textContent='已複製 ✓';
+        showToast('網址已複製，請貼到書籤或備註中');
+        setTimeout(function(){btn.textContent=old;},1600);
+      }).catch(function(){showToast('複製失敗，請手動選取網址');});
+    });
+  });
+
+  var copyPage=document.getElementById('copyPage');
+  var pageLink=document.querySelector('.copy-link').getAttribute('data-url');
+  copyPage.addEventListener('click',function(){
+    copyText(pageLink).then(function(){showToast('本頁連結已複製');})
+      .catch(function(){showToast('複製失敗，請手動複製網址');});
+  });
+
+  /* likes */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var likeNote=document.getElementById('likeNote');
+  var base=128;
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    likeCount.textContent=on?base+1:base;
+    likeNote.textContent=on?'感謝支持，你的收藏意識很強！':'點一下支持這份「請截圖存網址」清單。';
+    if(on) showToast('已按讚，收藏前別忘了截圖存址');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>400);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
